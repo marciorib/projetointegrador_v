@@ -1,0 +1,31 @@
+
+📁 Estrutura de arquivos
+src/
+├── lib/
+│   └── sensorData.js
+├── components/
+│   └── dashboard/
+│       ├── SensorCard.jsx
+│       ├── PumpStatus.jsx
+│       ├── SensorChart.jsx
+│       ├── IrrigationLog.jsx
+│       ├── ConnectionStatus.jsx
+│       └── SoilMoistureGauge.jsx
+└── pages/
+    └── Dashboard.jsx
+
+--------------------------------------------------------------------------------------------------------------------------------------
+
+Dependências necessárias: react, framer-motion, recharts, lucide-react, date-fns e tailwindcss. Todos já estão instalados neste projeto 
+Base44. Para adaptar para Python/ESP32, os dados fixos em sensorData.js serão substituídos por chamadas à API que recebe os dados do 
+microcontrolador via Bluetooth/Wi-Fi.
+
+Linux (Ubuntu/Debian) Node.js
+
+curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+Recomendação: Baixe a versão LTS (ex: 20.x) — é a mais estável. Após instalar, volte ao projeto e rode npm install e depois npm run dev.
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
